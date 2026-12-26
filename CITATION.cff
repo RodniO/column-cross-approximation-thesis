@@ -1,0 +1,26 @@
+cff-version: "1.2.0"
+message: "При цитировании этой редакции укажите дату пересмотра (декабрь 2026 г.)."
+title: "Существование и построение близких к оптимальным столбцовых и крестовых аппроксимаций матриц"
+authors:
+  - family-names: "Осинский"
+    given-names: "Александр Игоревич"
+url: "https://github.com/RodniO/column-cross-approximation-thesis"
+version: "2026-12"
+preferred-citation:
+  type: "thesis"
+  title: "Существование и построение близких к оптимальным столбцовых и крестовых аппроксимаций матриц"
+  authors:
+    - family-names: "Осинский"
+      given-names: "Александр Игоревич"
+  thesis-type: "Диссертация на соискание учёной степени доктора физико-математических наук"
+  institution:
+    name: "Институт вычислительной математики им. Г. И. Марчука РАН"
+    city: "Москва"
+  year: 2026
+  month: 12
+  year-original: 2025
+  edition: "Исправленная и дополненная авторская редакция"
+  languages: ["ru"]
+  pages: 365
+  notes: "Защищена 23 апреля 2025 года в МГУ имени М. В. Ломоносова. Авторская редакция от декабря 2026 года."
+  url: "https://github.com/RodniO/column-cross-approximation-thesis"
