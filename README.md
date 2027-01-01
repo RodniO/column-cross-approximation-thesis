@@ -2,11 +2,11 @@
 
 **Александр Игоревич Осинский** · Докторская диссертация по вычислительной математике · ИВМ РАН
 
-**[Скачать PDF](./Osinsky-thesis-2026.pdf?raw=true)** (408 с., 4,4 МБ) · [Читать на GitHub](./Osinsky-thesis-2026.pdf) · [Исходная версия и материалы защиты в МГУ](https://dissovet.msu.ru/dissertation/3347) · [English](#english)
+**[Скачать PDF](./Osinsky-thesis-2026.pdf?raw=true)** (411 с., 4,4 МБ) · [Читать на GitHub](./Osinsky-thesis-2026.pdf) · [Исходная версия и материалы защиты в МГУ](https://dissovet.msu.ru/dissertation/3347) · [English](#english)
 
 ## Об этой редакции
 
-Диссертация защищена 23 апреля 2025 года в МГУ имени М. В. Ломоносова. В **исправленной и дополненной авторской редакции от декабря 2026 года** автор исправил обнаруженные ошибки и неточности, дополнил доказательства и привёл новые результаты, полученные после защиты.
+Диссертация защищена 23 апреля 2025 года в МГУ имени М. В. Ломоносова. В **исправленной и дополненной авторской редакции от января 2027 года** автор исправил обнаруженные ошибки и неточности, дополнил доказательства и привёл новые результаты, полученные после защиты.
 
 В эту редакцию вошли также некоторые следствия и обобщения результатов диссертации, которые автор обсуждал с коллегами. Добавлены ссылки на новые работы, в которых удалось улучшить отдельные результаты диссертации.
 
@@ -16,7 +16,7 @@
 
 Все изменения в тексте этой редакции автор вносил с помощью ИИ. Если предложенный текст не соответствовал задуманной форме изложения или выбранному автором методу доказательства, автор последовательно уточнял запрос до получения нужного варианта.
 
-В тех случаях, когда ИИ частично или полностью предложил сам результат, пример или метод доказательства, это прямо отмечено в тексте. Так, на с. 48 описано, как ИИ улучшил оценку (2.22), а на с. 140 отмечено, что ИИ получил оценку из теоремы 2.35 и доказал её.
+В тех случаях, когда ИИ частично или полностью предложил сам результат, пример или метод доказательства, это прямо отмечено в тексте. Так, на с. 48 описано, как ИИ улучшил оценку (2.22), а на с. 143 отмечено, что ИИ получил оценку из теоремы 2.36 и доказал её.
 
 ## О работе
 
@@ -25,31 +25,31 @@
 | Где искать | Страницы |
 | --- | ---: |
 | Определения и связь с QR- и LU-разложениями | 20–36 |
-| Верхние и нижние оценки погрешности | 37–157 |
-| Вероятностные оценки | 158–187 |
-| Поиск подматриц и выбор ранга | 188–290 |
-| Численные эксперименты | 290–299 |
-| Уравнения Смолуховского, восстановление матриц и неотрицательные аппроксимации | 300–332 |
-| Подробные версии алгоритмов (приложение A) | 363–378 |
-| Погрешность исключения Гаусса с полным выбором ведущего элемента (приложение D) | 390–402 |
-| Точность крестовых тензорных поездов (приложение E) | 402–408 |
+| Верхние и нижние оценки погрешности | 37–160 |
+| Вероятностные оценки | 161–190 |
+| Поиск подматриц и выбор ранга | 191–293 |
+| Численные эксперименты | 293–302 |
+| Уравнения Смолуховского, восстановление матриц и неотрицательные аппроксимации | 303–335 |
+| Подробные версии алгоритмов (приложение A) | 366–381 |
+| Погрешность исключения Гаусса с полным выбором ведущего элемента (приложение D) | 393–405 |
+| Точность крестовых тензорных поездов (приложение E) | 405–411 |
 
 ## Как цитировать эту редакцию
 
-Осинский А. И. *Существование и построение близких к оптимальным столбцовых и крестовых аппроксимаций матриц*. Диссертация на соискание учёной степени доктора физико-математических наук. Москва, 2025. Исправленная и дополненная авторская редакция, декабрь 2026 г. 408 с. [Электронная версия](https://github.com/RodniO/column-cross-approximation-thesis).
+Осинский А. И. *Существование и построение близких к оптимальным столбцовых и крестовых аппроксимаций матриц*. Диссертация на соискание учёной степени доктора физико-математических наук. Москва, 2025. Исправленная и дополненная авторская редакция, январь 2027 г. 411 с. [Электронная версия](https://github.com/RodniO/column-cross-approximation-thesis).
 
 <details>
 <summary>BibTeX</summary>
 
 ```bibtex
-@phdthesis{Osinsky2026ColumnCross,
+@phdthesis{Osinsky2027ColumnCross,
   author  = {Осинский, Александр Игоревич},
   title   = {Существование и построение близких к оптимальным столбцовых и крестовых аппроксимаций матриц},
   type    = {Диссертация на соискание учёной степени доктора физико-математических наук},
   school  = {МГУ имени М. В. Ломоносова},
   address = {Москва},
-  year    = {2026},
-  month   = dec,
+  year    = {2027},
+  month   = jan,
   note    = {Исправленная и дополненная авторская редакция. Дата защиты 23 апреля 2025 г.},
   url     = {https://github.com/RodniO/column-cross-approximation-thesis}
 }
@@ -65,10 +65,10 @@ Alexander Osinsky · Doctor of Science dissertation in numerical mathematics · 
 
 The dissertation studies how accurately a matrix can be approximated using a subset of its columns or a subset of both rows and columns. It gives upper and lower error bounds in the Chebyshev, spectral and Frobenius norms and examines algorithms for selecting large-volume submatrices.
 
-The dissertation was [defended at Lomonosov Moscow State University](https://dissovet.msu.ru/dissertation/3347) on 23 April 2025. The revised and expanded December 2026 edition includes corrections, additional proofs and new results obtained after the defense. It also includes corollaries and generalizations that the author discussed with colleagues, along with references to recent work that improves on some of the original results.
+The dissertation was [defended at Lomonosov Moscow State University](https://dissovet.msu.ru/dissertation/3347) on 23 April 2025. The revised and expanded January 2027 edition includes corrections, additional proofs and new results obtained after the defense. It also includes corollaries and generalizations that the author discussed with colleagues, along with references to recent work that improves on some of the original results.
 
 ### Use of artificial intelligence
 
 The author used AI throughout the revision process to proofread the text, search the literature and write up mathematical results and proofs. Some corrections arose from comments and suggestions made by AI. When a draft departed from the intended presentation or proof method, the author refined the prompt until the text reflected the intended approach.
 
-The dissertation explicitly identifies results, examples and proof methods proposed in whole or in part by AI. Examples include the improvement to bound (2.22) on p. 48 and the bound and proof in Theorem 2.35 on p. 140.
+The dissertation explicitly identifies results, examples and proof methods proposed in whole or in part by AI. Examples include the improvement to bound (2.22) on p. 48 and the bound and proof in Theorem 2.36 on p. 143.
